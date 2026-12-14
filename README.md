@@ -13,13 +13,13 @@ Mean ± standard deviation over the 10 outer folds. Recall is the weakest metric
 
 ![Accuracy per outer fold compared with the baseline](images/accuracy.png)
 
-The spread between folds is noticeable, which is expected with about 30 test patients per fold.
+Each fold contains about 30 test patients.
 
 ## Data
 
 [Heart Disease dataset](https://archive.ics.uci.edu/dataset/45/heart+disease) from the UCI Machine Learning Repository (Cleveland): 303 patients, 13 features. 164 are healthy, 139 have heart disease (severity levels 1–4 merged into one class).
 
-Patients with heart disease tend to reach a lower maximum heart rate and show a stronger ST depression. The groups overlap, so no single feature is enough.
+Patients with heart disease tend to reach a lower maximum heart rate and show a stronger ST depression. The groups overlap, so neither feature separates them completely on its own.
 
 ![Maximum heart rate and ST depression by disease status](images/features.png)
 
@@ -34,7 +34,7 @@ Patients with heart disease tend to reach a lower maximum heart rate and show a 
 
 ![Coefficients of the final model](images/coefficients.png)
 
-The number of affected major vessels (`ca`), chest pain type 4 (`cp_4.0`), male sex and the thalassemia test result (`thal_7.0`) have the largest coefficients.
+The number of major vessels colored by fluoroscopy (`ca`), chest pain type 4 (`cp_4.0`), male sex and the thalassemia test result (`thal_7.0`) have the largest coefficients.
 
 Magnitudes are only partly comparable: numeric features are standardised, categorical ones are 0/1 encoded relative to a dropped category. The coefficients describe associations, not causes.
 
