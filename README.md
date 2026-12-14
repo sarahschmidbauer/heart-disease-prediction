@@ -2,8 +2,6 @@
 
 Can clinical measurements predict whether a person has heart disease? This project answers the question with a logistic regression evaluated by nested cross-validation.
 
-➡️ **[Open the notebook](heart_disease_prediction.ipynb)** (written in German)
-
 ## Result
 
 | Model | Accuracy | Precision | Recall | F1 |
