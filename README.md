@@ -57,7 +57,7 @@ Magnitudes are only partly comparable: numeric features are standardised, catego
 ## Limitations
 
 - The dataset is small and comes from a single clinic, so the results may not transfer to other populations.
-- For a medical application, recall matters most, because missing a sick patient is the more serious error. Hyperparameters were selected by accuracy, so recall was not specifically optimised.
+- Recall is 78.5 %. Hyperparameters were selected by accuracy, so recall was not specifically optimised.
 
 ## Run it
 
